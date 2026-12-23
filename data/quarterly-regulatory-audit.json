@@ -1,0 +1,901 @@
+{
+  "generated_at": "2026-12-23T14:08:07.410350+00:00",
+  "policy": "Quarterly regulatory audit only. Never auto-publish prescribing changes. Changed/uncertain records require clinical review before promotion to the live app.",
+  "source_hierarchy": [
+    "medicines.ie exact product SmPC",
+    "HPRA exact authorised/withdrawn product record or SmPC",
+    "EMA exact product information/SmPC"
+  ],
+  "results": [
+    {
+      "active_ingredient": "Methotrexate",
+      "brand_product": "ADVANZ 2.5 mg tablets",
+      "source_url": "https://www.medicines.ie/medicines/methotrexate-2-5-mg-tablets-34745",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:04:37.242698+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Methotrexate",
+      "brand_product": "Metoject pre-filled pen (Ireland)",
+      "source_url": "https://www.medac.eu/fileadmin/user_upload/medac-eu/SPCs/Ireland/Metoject_Pen-spc-ie.pdf",
+      "source_type": "Irish SmPC \u2014 medac product information",
+      "regulatory_status": "Metoject pre-filled pen is authorised in Ireland; HPRA product records available. The medac Irish SmPC is used because a corresponding Metoject page was not found in the current medicines.ie methotrexate listing.",
+      "checked_at": "2026-12-23T14:04:42.100749+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Leflunomide",
+      "brand_product": "Arava 20 mg representative",
+      "source_url": "https://www.medicines.ie/medicines/arava-20-mg-film-coated-tablets-31308",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:04:42.854981+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Sulfasalazine",
+      "brand_product": "Salazopyrin representative",
+      "source_url": "https://www.medicines.ie/medicines/salazopyrin-tablets-33670/spc",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:04:47.265889+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Hydroxychloroquine",
+      "brand_product": "Plaquenil 200 mg",
+      "source_url": "https://www.medicines.ie/medicines/plaquenil-tablets-33380/spc",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:04:51.161036+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Azathioprine",
+      "brand_product": "Imuran representative",
+      "source_url": "https://www.medicines.ie/medicines/imuran-tablets-25mg-32446",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:04:54.549746+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Mycophenolate mofetil",
+      "brand_product": "CellCept 500 mg representative",
+      "source_url": "https://www.medicines.ie/medicines/cellcept-500mg-film-coated-tablets-31588/spc",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:04:58.495762+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Mycophenolic acid",
+      "brand_product": "Myfortic 360 mg representative",
+      "source_url": "https://www.medicines.ie/medicines/myfortic-360-mg-gastro-resistant-tablets-32968/spc",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:02.735967+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Ciclosporin",
+      "brand_product": "Neoral representative",
+      "source_url": "https://www.medicines.ie/medicines/neoral-25mg-soft-capsules-33002/spc",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:06.954160+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Certolizumab pegol",
+      "brand_product": "Cimzia representative",
+      "source_url": "https://www.medicines.ie/medicines/cimzia-200-mg-solution-for-injection-in-pre-filled-syringe-31632",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:10.406530+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Abatacept",
+      "brand_product": "Orencia 125 mg SC representative",
+      "source_url": "https://www.medicines.ie/medicines/orencia-125-mg-solution-for-injection-in-pre-filled-pen-33240",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:15.638482+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Sarilumab",
+      "brand_product": "Kevzara representative",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kevzara",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:19.716455+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Anakinra",
+      "brand_product": "Kineret 100 mg representative",
+      "source_url": "https://www.medicines.ie/medicines/kineret-100-mg-0-67-ml-solution-for-injection-in-pre-filled-syringe-32599/spc",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:20.438110+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Secukinumab",
+      "brand_product": "Cosentyx representative",
+      "source_url": "https://www.medicines.ie/medicines/cosentyx-300mg-solution-for-injection-in-pre-filled-pen-35120/spc",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:24.993050+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Ixekizumab",
+      "brand_product": "Taltz representative",
+      "source_url": "https://www.medicines.ie/medicines/taltz-80-mg-solution-for-injection-in-pre-filled-syringe-33907",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:29.276259+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Bimekizumab",
+      "brand_product": "Bimzelx representative",
+      "source_url": "https://www.medicines.ie/medicines/bimzelx-160-mg-solution-for-injection-in-pre-filled-pen-35416/spc",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:32.908399+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Guselkumab",
+      "brand_product": "Tremfya representative",
+      "source_url": "https://www.medicines.ie/medicines/tremfya-100-mg-onepress-solution-for-injection-in-pre-filled-pen-34706/spc",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:36.824842+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Risankizumab",
+      "brand_product": "Skyrizi 150 mg",
+      "source_url": "https://www.medicines.ie/medicines/skyrizi-150-mg-solution-for-injection-in-pre-filled-pen-35083",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:41.455700+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Belimumab",
+      "brand_product": "Benlysta representative",
+      "source_url": "https://www.medicines.ie/medicines/benlysta-120-mg-and-400-mg-powder-for-concentrate-for-solution-for-infusion-31415/",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:45.642714+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Anifrolumab",
+      "brand_product": "Saphnelo 300 mg",
+      "source_url": "https://www.medicines.ie/medicines/saphnelo-300-mg-concentrate-for-solution-for-infusion-35488/spc",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:50.650073+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Mepolizumab",
+      "brand_product": "Nucala 100 mg representative",
+      "source_url": "https://www.medicines.ie/medicines/nucala-100-mg-powder-for-solution-for-injection-33145/spc",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:55.131152+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Baricitinib",
+      "brand_product": "Olumiant representative",
+      "source_url": "https://www.medicines.ie/medicines/olumiant-2-mg-and-4-mg-film-coated-tablets-33207",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:05:58.882240+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Tofacitinib",
+      "brand_product": "Xeljanz 5 mg representative",
+      "source_url": "https://www.medicines.ie/medicines/xeljanz-5mg-film-coated-tablets-34249/spc",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:02.721079+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Upadacitinib",
+      "brand_product": "Rinvoq 15 mg",
+      "source_url": "https://www.medicines.ie/medicines/rinvoq-15-mg-prolonged-release-tablets-34904/spc",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:06.303843+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Filgotinib",
+      "brand_product": "Jyseleca representative",
+      "source_url": "https://www.medicines.ie/medicines/jyseleca-100-mg-and-200-mg-film-coated-tablets-35020/spc",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:10.802869+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Etanercept",
+      "brand_product": "Enbrel",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enbrel",
+      "source_type": "EMA exact product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:15.556794+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Etanercept",
+      "brand_product": "Benepali",
+      "source_url": "https://www.medicines.ie/medicines/benepali-50-mg-solution-for-injection-in-pre-filled-syringe-31410",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:15.766076+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Etanercept",
+      "brand_product": "Nepexto (EMA)",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nepexto",
+      "source_type": "EMA exact product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:20.109308+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Infliximab",
+      "brand_product": "Remicade IV",
+      "source_url": "https://www.medicines.ie/medicines/remicade-powder-for-solution-for-infusion-33550",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:20.773152+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Infliximab",
+      "brand_product": "Inflectra IV",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/inflectra",
+      "source_type": "EMA exact product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:24.899304+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Infliximab",
+      "brand_product": "Flixabi IV",
+      "source_url": "https://www.medicines.ie/medicines/flixabi-100-mg-powder-for-concentrate-for-solution-for-infusion-32162/spc",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:25.137696+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Infliximab",
+      "brand_product": "Remsima IV",
+      "source_url": "https://www.medicines.ie/medicines/remsima-100-mg-powder-for-concentrate-for-solution-for-infusion-36290/spc",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:29.153888+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Infliximab",
+      "brand_product": "Remsima SC",
+      "source_url": "https://www.medicines.ie/medicines/remsima-sc-120-mg-solution-for-injection-in-pre-filled-pen-36326",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:33.124106+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Infliximab",
+      "brand_product": "Zessly IV (EMA)",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zessly",
+      "source_type": "EMA exact product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:37.787548+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Golimumab",
+      "brand_product": "Simponi",
+      "source_url": "https://www.medicines.ie/medicines/simponi-50-mg-solution-for-injection-in-pre-filled-pen-33739/spc",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:38.196329+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Golimumab",
+      "brand_product": "Gobivaz",
+      "source_url": "https://www.medicines.ie/medicines/gobivaz-50-mg-solution-for-injection-in-pre-filled-pen-36632",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:42.215675+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Golimumab",
+      "brand_product": "Gotenfia (EMA)",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gotenfia",
+      "source_type": "EMA product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:46.240029+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Rituximab",
+      "brand_product": "MabThera IV",
+      "source_url": "https://www.medicines.ie/medicines/mabthera-500-mg-concentrate-for-solution-for-infusion-32771",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:46.562418+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Rituximab",
+      "brand_product": "Ruxience IV",
+      "source_url": "https://www.medicines.ie/medicines/ruxience-100mg-and-500mg-concentrate-for-solution-for-infusion-35003",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:51.219055+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Rituximab",
+      "brand_product": "Truxima IV",
+      "source_url": "https://www.medicines.ie/medicines/truxima-100-mg-500-mg-concentrate-for-solution-for-infusion-36286",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:54.437388+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Rituximab",
+      "brand_product": "Rixathon IV (EMA)",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rixathon",
+      "source_type": "EMA product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:59.604561+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Rituximab",
+      "brand_product": "Riximyo IV (EMA)",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/riximyo",
+      "source_type": "EMA product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:06:59.806671+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Rituximab",
+      "brand_product": "Ituxredi IV (EMA)",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ituxredi",
+      "source_type": "EMA product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:07:00.032807+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Tocilizumab",
+      "brand_product": "RoActemra SC",
+      "source_url": "https://www.medicines.ie/medicines/roactemra-162-mg-solution-for-injection-in-pre-filled-pen-33646/spc",
+      "source_type": "medicines.ie exact SC product",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:07:00.316181+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Tocilizumab",
+      "brand_product": "RoActemra IV",
+      "source_url": "https://www.medicines.ie/medicines/roactemra-20-mg-ml-concentrate-for-solution-for-infusion--33648",
+      "source_type": "medicines.ie exact IV product",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:07:04.026329+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Tocilizumab",
+      "brand_product": "Avtozma SC",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/avtozma",
+      "source_type": "EMA exact product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:07:09.029687+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Tocilizumab",
+      "brand_product": "Avtozma IV",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/avtozma",
+      "source_type": "EMA exact product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:07:09.291367+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Tocilizumab",
+      "brand_product": "Tyenne SC",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tyenne",
+      "source_type": "EMA exact product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:07:09.396563+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Tocilizumab",
+      "brand_product": "Tyenne IV",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tyenne",
+      "source_type": "EMA exact product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:07:09.639650+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Tocilizumab",
+      "brand_product": "Tocilizumab STADA (EMA)",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tocilizumab-stada",
+      "source_type": "EMA exact product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:07:09.738748+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Tocilizumab",
+      "brand_product": "Tofidence IV (EMA)",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tocilizumab-stada",
+      "source_type": "EMA exact product information; product renamed Tocilizumab STADA",
+      "regulatory_status": "Previous product name; EMA product is now Tocilizumab STADA.",
+      "checked_at": "2026-12-23T14:07:10.144035+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Ustekinumab",
+      "brand_product": "Stelara",
+      "source_url": "https://www.medicines.ie/medicines/stelara-90-mg-solution-for-injection-in-pre-filled-pen-35460/spc",
+      "source_type": null,
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:07:10.374452+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Ustekinumab",
+      "brand_product": "Otulfi",
+      "source_url": "https://www.medicines.ie/medicines/otulfi-90-mg-solution-for-injection-in-pre-filled-pen-36738/spc",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:07:13.541984+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Ustekinumab",
+      "brand_product": "Absimky (EMA)",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/absimky",
+      "source_type": "EMA archived product information",
+      "regulatory_status": "EU marketing authorisation withdrawn 15/12/2025 at MAH request; product had not been marketed in EU.",
+      "checked_at": "2026-12-23T14:07:18.227203+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Ustekinumab",
+      "brand_product": "Eksunbi (EMA)",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eksunbi",
+      "source_type": "EMA archived product information",
+      "regulatory_status": "EU marketing authorisation withdrawn 19/08/2025 at MAH request; product had not been marketed in EU.",
+      "checked_at": "2026-12-23T14:07:18.415478+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Ustekinumab",
+      "brand_product": "Fymskina (EMA)",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fymskina",
+      "source_type": "EMA exact product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:07:18.787616+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Ustekinumab",
+      "brand_product": "Imuldosa (EMA)",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imuldosa",
+      "source_type": "EMA exact product information",
+      "regulatory_status": "not yet normalised",
+      "checked_at": "2026-12-23T14:07:19.075166+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Adalimumab",
+      "brand_product": "Humira 40 mg pen",
+      "source_url": "https://www.medicines.ie/medicines/humira-40mg-solution-for-injection-in-pre-filled-pen-32384/spc",
+      "source_type": "IE SmPC",
+      "regulatory_status": "current",
+      "checked_at": "2026-12-23T14:07:19.781137+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Adalimumab",
+      "brand_product": "AMGEVITA high-concentration pen/syringe",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/amgevita",
+      "source_type": "EMA product information / SmPC",
+      "regulatory_status": "current presentation; older low-concentration pen/syringe discontinued",
+      "checked_at": "2026-12-23T14:07:22.847619+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Adalimumab",
+      "brand_product": "Hulio",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hulio",
+      "source_type": "EMA product information / SmPC",
+      "regulatory_status": "HPRA-authorised; EMA product information",
+      "checked_at": "2026-12-23T14:07:23.574071+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Adalimumab",
+      "brand_product": "Idacio 40 mg pen",
+      "source_url": "https://www.medicines.ie/medicines/idacio-40-mg-solution-for-injection-in-pre-filled-pen-auto-injector--35244",
+      "source_type": "medicines.ie exact product SmPC",
+      "regulatory_status": "current",
+      "checked_at": "2026-12-23T14:07:23.953477+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Adalimumab",
+      "brand_product": "Idacio 40 mg syringe",
+      "source_url": "https://www.medicines.ie/medicines/idacio-40-mg-solution-for-injection-in-pre-filled-syringe-36696",
+      "source_type": "IE SmPC",
+      "regulatory_status": "current",
+      "checked_at": "2026-12-23T14:07:27.972306+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Adalimumab",
+      "brand_product": "Imraldi 40 mg pen",
+      "source_url": "https://www.medicines.ie/medicines/imraldi-40mg-solution-for-injection-in-pre-filled-pen-34656/spc",
+      "source_type": "medicines.ie exact product SmPC",
+      "regulatory_status": "current",
+      "checked_at": "2026-12-23T14:07:32.331134+00:00",
+      "status": "check-failed",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "active_ingredient": "Adalimumab",
+      "brand_product": "Imraldi 40 mg syringe",
+      "source_url": "https://www.medicines.ie/medicines/imraldi-40-mg-solution-for-injection-in-pre-filled-syringe-34657/spc",
+      "source_type": "IE SmPC",
+      "regulatory_status": "current",
+      "checked_at": "2026-12-23T14:07:33.283751+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Adalimumab",
+      "brand_product": "YUFLYMA high-concentration pen/syringe",
+      "source_url": "https://www.medicines.ie/medicines/yuflyma-pre-filled-pen-36289",
+      "source_type": "medicines.ie exact product SmPC",
+      "regulatory_status": "current",
+      "checked_at": "2026-12-23T14:07:37.194803+00:00",
+      "status": "check-failed",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "active_ingredient": "Adalimumab",
+      "brand_product": "Hukyndra",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hukyndra",
+      "source_type": "EMA product information / SmPC",
+      "regulatory_status": "EMA-linked",
+      "checked_at": "2026-12-23T14:07:37.969625+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Adalimumab",
+      "brand_product": "Hefiya",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hefiya",
+      "source_type": "EMA product information / SmPC",
+      "regulatory_status": "EMA-linked",
+      "checked_at": "2026-12-23T14:07:38.427635+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Adalimumab",
+      "brand_product": "Libmyris",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/libmyris",
+      "source_type": "EMA product information / SmPC",
+      "regulatory_status": "EMA-linked",
+      "checked_at": "2026-12-23T14:07:38.641733+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Methotrexate",
+      "brand_product": "Methotrexate Orion",
+      "source_url": "https://www.medicines.ie/medicines/methotrexate-orion-10-mg-tablets-34875",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:38.847291+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Methotrexate",
+      "brand_product": "Nordimet",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nordimet",
+      "source_type": "HPRA confirms authorised; product documents on EMA",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:42.108216+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Leflunomide",
+      "brand_product": "leflunomide medac",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/leflunomide-medac",
+      "source_type": "EMA product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:42.328786+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Leflunomide",
+      "brand_product": "leflunomide ratiopharm",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/leflunomide-ratiopharm",
+      "source_type": "EMA product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:42.799907+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Leflunomide",
+      "brand_product": "leflunomide zentiva",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/leflunomide-zentiva",
+      "source_type": "EMA product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:43.046770+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Sulfasalazine",
+      "brand_product": "Salazopyrin EN",
+      "source_url": "https://www.medicines.ie/medicines/salazopyrin-en-tablets-33669",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:43.319902+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Azathioprine",
+      "brand_product": "Imuger",
+      "source_url": "https://www.medicines.ie/medicines/imuger-25-mg-50-mg-film-coated-tablets-32440",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:46.867745+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Azathioprine",
+      "brand_product": "Jayempi",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jayempi",
+      "source_type": "EMA product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:51.039938+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Mycophenolate mofetil",
+      "brand_product": "Myfenax",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/myfenax",
+      "source_type": "EMA product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:51.570779+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Mycophenolate mofetil",
+      "brand_product": "Mycophenolate mofetil Teva",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mycophenolate-mofetil-teva",
+      "source_type": "EMA product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:51.880849+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Mycophenolate mofetil",
+      "brand_product": "Myclausen",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/myclausen",
+      "source_type": "EMA product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:52.065215+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Cyclophosphamide",
+      "brand_product": "Endoxana",
+      "source_url": "https://www.medicines.ie/medicines/endoxana-coated-tablets-50-mg-32008",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:52.263669+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Adalimumab",
+      "brand_product": "Hyrimoz",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hyrimoz",
+      "source_type": "EMA product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:56.391499+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Etanercept",
+      "brand_product": "Nepexto",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nepexto",
+      "source_type": "EMA exact product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:56.566301+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Golimumab",
+      "brand_product": "Simponi 50 mg pen",
+      "source_url": "https://www.medicines.ie/medicines/simponi-50-mg-solution-for-injection-in-pre-filled-pen-33739/spc",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:07:56.699205+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Ustekinumab",
+      "brand_product": "Otulfi 90 mg pen",
+      "source_url": "https://www.medicines.ie/medicines/otulfi-90-mg-solution-for-injection-in-pre-filled-pen-36738/spc",
+      "source_type": "medicines.ie exact product",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:08:00.888052+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Apremilast",
+      "brand_product": "Otezla",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/otezla",
+      "source_type": "EMA product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:08:05.778178+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Apremilast",
+      "brand_product": "Apremilast Accord",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/apremilast-accord",
+      "source_type": "EMA product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:08:06.379484+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Deucravacitinib",
+      "brand_product": "Sotyktu",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sotyktu",
+      "source_type": "EMA product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:08:06.729076+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Voclosporin",
+      "brand_product": "Lupkynis",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lupkynis",
+      "source_type": "EMA product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:08:06.927816+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    },
+    {
+      "active_ingredient": "Avacopan",
+      "brand_product": "Tavneos",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tavneos",
+      "source_type": "EMA product information",
+      "regulatory_status": "to confirm during source audit",
+      "checked_at": "2026-12-23T14:08:07.192149+00:00",
+      "observed_update_text": null,
+      "status": "reachable-manual-review"
+    }
+  ]
+}
